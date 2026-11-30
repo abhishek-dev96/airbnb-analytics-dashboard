@@ -82,3 +82,9 @@ Academic project focused on business intelligence, data analytics, interactive v
 3. Run `npm install`.
 4. Run `npm run dev`.
 5. Open the localhost URL in your browser.
+
+## Live Demo
+
+[View Live Airbnb Analytics Dashboard](https://airbnb-analytics-dashboard-opal.vercel.app)
+
+Successfully deployed on Vercel.
